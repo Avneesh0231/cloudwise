@@ -59,7 +59,8 @@ npm run dev
 - **Live Frontend (Vercel):** `https://cloudwise-taupe.vercel.app/`
 - **Backend Health Check (Render):** `https://cloudwise-backend-xipn.onrender.com/health`
 - **GitHub Repository:** `[https://github.com/Avneesh0231/cloudwise]`
-- **Architecture Diagram (PNG/PDF):** `[docs/architecture.png]`
+- **Architecture Diagram (PNG/PDF):** `[https://github.com/Avneesh0231/cloudwise/blob/main/docs/architecture.png]`
+
 - **Demo Video :** `https://drive.google.com/file/d/1LagmeXok8EOfB5B_tzhUkrfwouLAPWZ7/view?usp=drivesdk`
 
 ## 8. Declaration
