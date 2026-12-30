@@ -60,7 +60,7 @@ npm run dev
 - **Backend Health Check (Render):** `https://cloudwise-backend-xipn.onrender.com/health`
 - **GitHub Repository:** `[https://github.com/Avneesh0231/cloudwise]`
 - **Architecture Diagram (PNG/PDF):** `[docs/architecture.png]`
-- **Demo Video (2–3 min):** `<add-youtube-unlisted-or-drive-link>`
+- **Demo Video :** `https://drive.google.com/file/d/1LagmeXok8EOfB5B_tzhUkrfwouLAPWZ7/view?usp=drivesdk`
 
 ## 8. Declaration
 I, **Avneesh Kumar Mishra** (`2500320100357`), declare that CloudWise is my original work submitted for Fundamental Cloud Computing (`25VA302`), Problem 2, and all live services run on free-tier cloud platforms without any paid plans.
